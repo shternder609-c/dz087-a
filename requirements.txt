@@ -1,0 +1,2 @@
+# Python 3.12.7 in the original environment. Standard library only.
+# External commands: tcpdump, tshark, strace, iproute2; see README.md.

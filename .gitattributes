@@ -1,0 +1,4 @@
+# Keep archived bytes and SHA-256 stable, including CRLF source documents.
+* -text
+*.png binary
+*.pcap binary

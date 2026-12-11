@@ -1,0 +1,14 @@
+# Never publish generated secrets or local state.
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+_local_runs/
