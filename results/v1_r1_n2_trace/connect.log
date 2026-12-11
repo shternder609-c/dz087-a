@@ -1,0 +1,11 @@
+1796660542.409863 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660543.404636 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660544.403299 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660545.409098 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660546.404002 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660547.402049 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660548.412034 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660549.403231 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660550.437071 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660551.403177 connect(3, {sa_family=AF_INET, sin_port=htons(18087), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Операция выполняется в данный момент)
+1796660552.431845 +++ exited with 0 +++

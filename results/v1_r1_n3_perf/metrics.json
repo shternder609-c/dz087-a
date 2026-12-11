@@ -1,0 +1,22 @@
+{
+  "run": "v1_r1_n3_perf",
+  "version": "v1",
+  "rate": 1,
+  "mode": "perf",
+  "pid": 61802,
+  "planned": 10,
+  "completed": 10,
+  "full_success": 10,
+  "request_errors": 0,
+  "work": 10,
+  "checks": 0,
+  "server_work": 10,
+  "server_checks": 0,
+  "response_body_bytes": 120,
+  "seconds": 10.000671,
+  "throughput": 1.0,
+  "op_p50_ms": 1.822,
+  "op_p95_ms": 15.419,
+  "late_p95_ms": 12.311,
+  "deadline_miss": 0
+}

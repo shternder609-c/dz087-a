@@ -1,0 +1,29 @@
+alt-workstation-goncharov
+2026-12-07T19:19:11+03:00
+NAME="ALT Workstation"
+VERSION="11.1"
+ID=altlinux
+VERSION_ID=11.1
+PRETTY_NAME="ALT Workstation 11.1 (Prometheus)"
+ANSI_COLOR="1;33"
+CPE_NAME="cpe:/o:alt:workstation:11.1"
+BUILD_ID="ALT Workstation 11.1"
+ALT_BRANCH_ID="p11"
+HOME_URL="https://basealt.ru/"
+BUG_REPORT_URL="https://bugs.altlinux.org/"
+DOCUMENTATION_URL="https://docs.altlinux.org/"
+SUPPORT_URL="https://support.basealt.ru/"
+LOGO=alt-distro-logo
+6.12.41-6.12-alt1
+1
+               total        used        free      shared  buff/cache   available
+Mem:            1971        1084         120          16         937         886
+Swap:           3941         330        3611
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+Python 3.12.7
+tcpdump version 4.99.5
+libpcap version 1.10.5 (with TPACKET_V3)
+Running as user "root" and group "root". This could be dangerous.
+TShark (Wireshark) 4.6.10 (Git commit eac916f07299).
+
+strace -- version 6.16-alt1

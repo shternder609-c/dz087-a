@@ -1,0 +1,11 @@
+Reading Package Lists...
+Building Dependency Tree...
+The following extra packages will be installed:
+  libbcg729  libmaxminddb  libspandsp4    wireshark-base
+  liblua5.4  libsmi        snmp-mibs-std
+The following NEW packages will be installed:
+  libbcg729  libmaxminddb  libspandsp4    tshark
+  liblua5.4  libsmi        snmp-mibs-std  wireshark-base
+0 upgraded, 8 newly installed, 0 removed and 986 not upgraded.
+Need to get 26.3MB of archives.
+After unpacking 163MB of additional disk space will be used.

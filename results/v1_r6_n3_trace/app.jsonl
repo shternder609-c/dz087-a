@@ -1,0 +1,122 @@
+{"ts": 1796660609.5146105, "pid": 35906, "event": "start", "version": "v1", "rate": 6, "seconds": 10, "run": "v1_r6_n3_trace", "extra": 0}
+{"ts": 1796660609.5225651, "pid": 35906, "event": "request", "path": "/work", "op": 1, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 5.663140000024214}
+{"ts": 1796660609.522669, "pid": 35906, "event": "operation", "op": 1, "ok": true, "all_ok": true, "ms": 5.79769099999794, "late_ms": 2.118566000035571, "deadline_miss": false}
+{"ts": 1796660609.6839585, "pid": 35906, "event": "request", "path": "/work", "op": 2, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 2.2159669999837206}
+{"ts": 1796660609.6840916, "pid": 35906, "event": "operation", "op": 2, "ok": true, "all_ok": true, "ms": 2.386824000041088, "late_ms": 0.2829723332524736, "deadline_miss": false}
+{"ts": 1796660609.8614156, "pid": 35906, "event": "request", "path": "/work", "op": 3, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 11.518507999880967}
+{"ts": 1796660609.8615007, "pid": 35906, "event": "operation", "op": 3, "ok": true, "all_ok": true, "ms": 11.634133999905316, "late_ms": 1.7815436667660833, "deadline_miss": false}
+{"ts": 1796660610.0174077, "pid": 35906, "event": "request", "path": "/work", "op": 4, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.5878899998824636}
+{"ts": 1796660610.0174906, "pid": 35906, "event": "operation", "op": 4, "ok": true, "all_ok": true, "ms": 1.6967619999377348, "late_ms": 1.0424869999496877, "deadline_miss": false}
+{"ts": 1796660610.1946516, "pid": 35906, "event": "request", "path": "/work", "op": 5, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 11.628602999962823}
+{"ts": 1796660610.1957016, "pid": 35906, "event": "operation", "op": 5, "ok": true, "all_ok": true, "ms": 12.708038000027955, "late_ms": 1.5717883331944904, "deadline_miss": false}
+{"ts": 1796660610.351295, "pid": 35906, "event": "request", "path": "/work", "op": 6, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.2824920002003637}
+{"ts": 1796660610.3513749, "pid": 35906, "event": "operation", "op": 6, "ok": true, "all_ok": true, "ms": 1.387436999948477, "late_ms": 1.9023366667170194, "deadline_miss": false}
+{"ts": 1796660610.5252247, "pid": 35906, "event": "request", "path": "/work", "op": 7, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 3.3276920000844257}
+{"ts": 1796660610.525354, "pid": 35906, "event": "operation", "op": 7, "ok": true, "all_ok": true, "ms": 3.4769300000334624, "late_ms": 7.123942999896826, "deadline_miss": false}
+{"ts": 1796660610.6832783, "pid": 35906, "event": "request", "path": "/work", "op": 8, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.5844040001411486}
+{"ts": 1796660610.6833622, "pid": 35906, "event": "operation", "op": 8, "ok": true, "all_ok": true, "ms": 1.706990999991831, "late_ms": 0.23696533321526658, "deadline_miss": false}
+{"ts": 1796660610.8526635, "pid": 35906, "event": "request", "path": "/work", "op": 9, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.7375790000642155}
+{"ts": 1796660610.852747, "pid": 35906, "event": "operation", "op": 9, "ok": true, "all_ok": true, "ms": 1.8521209999562416, "late_ms": 2.809079666803882, "deadline_miss": false}
+{"ts": 1796660611.0386894, "pid": 35906, "event": "request", "path": "/work", "op": 10, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 12.620316000038656}
+{"ts": 1796660611.039076, "pid": 35906, "event": "operation", "op": 10, "ok": true, "all_ok": true, "ms": 13.027671999907398, "late_ms": 11.29496199996538, "deadline_miss": false}
+{"ts": 1796660611.1832898, "pid": 35906, "event": "request", "path": "/work", "op": 11, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.6971529998954793}
+{"ts": 1796660611.1833742, "pid": 35906, "event": "operation", "op": 11, "ok": true, "all_ok": true, "ms": 1.8061959999613464, "late_ms": 0.14913033328411984, "deadline_miss": false}
+{"ts": 1796660611.3502407, "pid": 35906, "event": "request", "path": "/work", "op": 12, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.7039760000443493}
+{"ts": 1796660611.3503296, "pid": 35906, "event": "operation", "op": 12, "ok": true, "all_ok": true, "ms": 1.8291589999535063, "late_ms": 0.4153216666509252, "deadline_miss": false}
+{"ts": 1796660611.5171015, "pid": 35906, "event": "request", "path": "/work", "op": 13, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 2.027427000030002}
+{"ts": 1796660611.5171845, "pid": 35906, "event": "operation", "op": 13, "ok": true, "all_ok": true, "ms": 2.1319210000001476, "late_ms": 0.3004749999035994, "deadline_miss": false}
+{"ts": 1796660611.683352, "pid": 35906, "event": "request", "path": "/work", "op": 14, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.4115419999143342}
+{"ts": 1796660611.683435, "pid": 35906, "event": "operation", "op": 14, "ok": true, "all_ok": true, "ms": 1.521066000123028, "late_ms": 0.4946113331243396, "deadline_miss": false}
+{"ts": 1796660611.8522732, "pid": 35906, "event": "request", "path": "/work", "op": 15, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.9159989999479876}
+{"ts": 1796660611.8523877, "pid": 35906, "event": "operation", "op": 15, "ok": true, "all_ok": true, "ms": 2.0637039999655826, "late_ms": 2.237065666804483, "deadline_miss": false}
+{"ts": 1796660612.0243342, "pid": 35906, "event": "request", "path": "/work", "op": 16, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 3.1837850001465995}
+{"ts": 1796660612.0246494, "pid": 35906, "event": "operation", "op": 16, "ok": true, "all_ok": true, "ms": 3.524347999928068, "late_ms": 6.372414999987086, "deadline_miss": false}
+{"ts": 1796660612.185345, "pid": 35906, "event": "request", "path": "/work", "op": 17, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 3.1191349999062368}
+{"ts": 1796660612.1854267, "pid": 35906, "event": "operation", "op": 17, "ok": true, "all_ok": true, "ms": 3.225752999924225, "late_ms": 0.7822763332114846, "deadline_miss": false}
+{"ts": 1796660612.3496442, "pid": 35906, "event": "request", "path": "/work", "op": 18, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.2986429999273241}
+{"ts": 1796660612.3497245, "pid": 35906, "event": "operation", "op": 18, "ok": true, "all_ok": true, "ms": 1.407855000024938, "late_ms": 0.23116866668715375, "deadline_miss": false}
+{"ts": 1796660612.519673, "pid": 35906, "event": "request", "path": "/work", "op": 19, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 3.2985380000809528}
+{"ts": 1796660612.5198047, "pid": 35906, "event": "operation", "op": 19, "ok": true, "all_ok": true, "ms": 3.469465000080163, "late_ms": 1.5814629998658347, "deadline_miss": false}
+{"ts": 1796660612.694286, "pid": 35906, "event": "request", "path": "/work", "op": 20, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 5.388821999986249}
+{"ts": 1796660612.6943789, "pid": 35906, "event": "operation", "op": 20, "ok": true, "all_ok": true, "ms": 5.502924999973402, "late_ms": 7.4563963332821, "deadline_miss": false}
+{"ts": 1796660612.8496351, "pid": 35906, "event": "request", "path": "/work", "op": 21, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3850440000169328}
+{"ts": 1796660612.8497157, "pid": 35906, "event": "operation", "op": 21, "ok": true, "all_ok": true, "ms": 1.4921440001671726, "late_ms": 0.13822866662849265, "deadline_miss": false}
+{"ts": 1796660613.0178862, "pid": 35906, "event": "request", "path": "/work", "op": 22, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.5154370000800554}
+{"ts": 1796660613.0179715, "pid": 35906, "event": "operation", "op": 22, "ok": true, "all_ok": true, "ms": 1.6204030000608327, "late_ms": 1.598577999857298, "deadline_miss": false}
+{"ts": 1796660613.1875594, "pid": 35906, "event": "request", "path": "/work", "op": 23, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 4.140693999943323}
+{"ts": 1796660613.1876516, "pid": 35906, "event": "operation", "op": 23, "ok": true, "all_ok": true, "ms": 4.256691000136925, "late_ms": 1.975865333179172, "deadline_miss": false}
+{"ts": 1796660613.3507402, "pid": 35906, "event": "request", "path": "/work", "op": 24, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 2.225591999831522}
+{"ts": 1796660613.350831, "pid": 35906, "event": "operation", "op": 24, "ok": true, "all_ok": true, "ms": 2.35150599996814, "late_ms": 0.39430966671716305, "deadline_miss": false}
+{"ts": 1796660613.51885, "pid": 35906, "event": "request", "path": "/work", "op": 25, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 2.975891000005504}
+{"ts": 1796660613.5190003, "pid": 35906, "event": "operation", "op": 25, "ok": true, "all_ok": true, "ms": 3.1523109998943255, "late_ms": 1.0939080000298418, "deadline_miss": false}
+{"ts": 1796660613.700025, "pid": 35906, "event": "request", "path": "/work", "op": 26, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 9.315355999888197}
+{"ts": 1796660613.7001464, "pid": 35906, "event": "operation", "op": 26, "ok": true, "all_ok": true, "ms": 9.45593899996311, "late_ms": 9.269473333233691, "deadline_miss": false}
+{"ts": 1796660613.8502874, "pid": 35906, "event": "request", "path": "/work", "op": 27, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.8497910000405682}
+{"ts": 1796660613.85042, "pid": 35906, "event": "operation", "op": 27, "ok": true, "all_ok": true, "ms": 2.0102400001178466, "late_ms": 0.3220276666979771, "deadline_miss": false}
+{"ts": 1796660614.0173256, "pid": 35906, "event": "request", "path": "/work", "op": 28, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 2.086030999862487}
+{"ts": 1796660614.0175862, "pid": 35906, "event": "operation", "op": 28, "ok": true, "all_ok": true, "ms": 2.374188999965554, "late_ms": 0.4602330000125221, "deadline_miss": false}
+{"ts": 1796660614.196168, "pid": 35906, "event": "request", "path": "/work", "op": 29, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 13.515051000013045}
+{"ts": 1796660614.196293, "pid": 35906, "event": "operation", "op": 29, "ok": true, "all_ok": true, "ms": 13.663919000009628, "late_ms": 1.2090103332411672, "deadline_miss": false}
+{"ts": 1796660614.3529031, "pid": 35906, "event": "request", "path": "/work", "op": 30, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 3.0044850000194856}
+{"ts": 1796660614.3530066, "pid": 35906, "event": "operation", "op": 30, "ok": true, "all_ok": true, "ms": 3.1349379999028315, "late_ms": 1.786010666819493, "deadline_miss": false}
+{"ts": 1796660614.516916, "pid": 35906, "event": "request", "path": "/work", "op": 31, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3761269999577053}
+{"ts": 1796660614.5169978, "pid": 35906, "event": "operation", "op": 31, "ok": true, "all_ok": true, "ms": 1.4809320000495063, "late_ms": 0.7653860000118584, "deadline_miss": false}
+{"ts": 1796660614.6831546, "pid": 35906, "event": "request", "path": "/work", "op": 32, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.4758630002233986}
+{"ts": 1796660614.683251, "pid": 35906, "event": "operation", "op": 32, "ok": true, "all_ok": true, "ms": 1.5983910000159085, "late_ms": 0.23383433313028945, "deadline_miss": false}
+{"ts": 1796660614.8587694, "pid": 35906, "event": "request", "path": "/work", "op": 33, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 8.00552400005472}
+{"ts": 1796660614.8589506, "pid": 35906, "event": "operation", "op": 33, "ok": true, "all_ok": true, "ms": 8.215946000063923, "late_ms": 2.6478816666895, "deadline_miss": false}
+{"ts": 1796660615.018313, "pid": 35906, "event": "request", "path": "/work", "op": 34, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3610590001462697}
+{"ts": 1796660615.0183947, "pid": 35906, "event": "operation", "op": 34, "ok": true, "all_ok": true, "ms": 1.464360999989367, "late_ms": 2.178600999968694, "deadline_miss": false}
+{"ts": 1796660615.183028, "pid": 35906, "event": "request", "path": "/work", "op": 35, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.4188070001637243}
+{"ts": 1796660615.1831093, "pid": 35906, "event": "operation", "op": 35, "ok": true, "all_ok": true, "ms": 1.5261470000496047, "late_ms": 0.16502933317497082, "deadline_miss": false}
+{"ts": 1796660615.3501997, "pid": 35906, "event": "request", "path": "/work", "op": 36, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3136899999608431}
+{"ts": 1796660615.3502796, "pid": 35906, "event": "operation", "op": 36, "ok": true, "all_ok": true, "ms": 1.4190570000209846, "late_ms": 0.7754926666621031, "deadline_miss": false}
+{"ts": 1796660615.5229888, "pid": 35906, "event": "request", "path": "/work", "op": 37, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 5.901509000068472}
+{"ts": 1796660615.524123, "pid": 35906, "event": "operation", "op": 37, "ok": true, "all_ok": true, "ms": 7.05943799994202, "late_ms": 2.308627000047636, "deadline_miss": false}
+{"ts": 1796660615.682918, "pid": 35906, "event": "request", "path": "/work", "op": 38, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.2790759999461443}
+{"ts": 1796660615.6829982, "pid": 35906, "event": "operation", "op": 38, "ok": true, "all_ok": true, "ms": 1.3847329998952773, "late_ms": 0.19526833330019144, "deadline_miss": false}
+{"ts": 1796660615.8500757, "pid": 35906, "event": "request", "path": "/work", "op": 39, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.794646999996985}
+{"ts": 1796660615.8501601, "pid": 35906, "event": "operation", "op": 39, "ok": true, "all_ok": true, "ms": 1.9239800001287222, "late_ms": 0.15084966662470833, "deadline_miss": false}
+{"ts": 1796660616.0817533, "pid": 35906, "event": "request", "path": "/work", "op": 40, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 60.40655299989339}
+{"ts": 1796660616.0818503, "pid": 35906, "event": "operation", "op": 40, "ok": true, "all_ok": true, "ms": 60.531105000109164, "late_ms": 6.5677739999046025, "deadline_miss": false}
+{"ts": 1796660616.1925666, "pid": 35906, "event": "request", "path": "/work", "op": 41, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3118080000822374}
+{"ts": 1796660616.1968198, "pid": 35906, "event": "operation", "op": 41, "ok": true, "all_ok": true, "ms": 5.5820129998664925, "late_ms": 9.812561333319536, "deadline_miss": false}
+{"ts": 1796660616.3522077, "pid": 35906, "event": "request", "path": "/work", "op": 42, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.2864499999523105}
+{"ts": 1796660616.352287, "pid": 35906, "event": "operation", "op": 42, "ok": true, "all_ok": true, "ms": 1.3907540001127927, "late_ms": 2.811225666619066, "deadline_miss": false}
+{"ts": 1796660616.5203078, "pid": 35906, "event": "request", "path": "/work", "op": 43, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 2.365112000006775}
+{"ts": 1796660616.520447, "pid": 35906, "event": "operation", "op": 43, "ok": true, "all_ok": true, "ms": 2.5454689998696267, "late_ms": 3.1479790000048524, "deadline_miss": false}
+{"ts": 1796660616.689525, "pid": 35906, "event": "request", "path": "/work", "op": 44, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 2.4359540000205016}
+{"ts": 1796660616.6896205, "pid": 35906, "event": "operation", "op": 44, "ok": true, "all_ok": true, "ms": 2.5504169998384896, "late_ms": 5.6504803333155, "deadline_miss": false}
+{"ts": 1796660616.854508, "pid": 35906, "event": "request", "path": "/work", "op": 45, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 5.344350000086706}
+{"ts": 1796660616.8546238, "pid": 35906, "event": "operation", "op": 45, "ok": true, "all_ok": true, "ms": 5.485162000013588, "late_ms": 1.0526676667268475, "deadline_miss": false}
+{"ts": 1796660617.0172477, "pid": 35906, "event": "request", "path": "/work", "op": 46, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3301909998517658}
+{"ts": 1796660617.0173295, "pid": 35906, "event": "operation", "op": 46, "ok": true, "all_ok": true, "ms": 1.4320810000754136, "late_ms": 1.1453449999407894, "deadline_miss": false}
+{"ts": 1796660617.1835864, "pid": 35906, "event": "request", "path": "/work", "op": 47, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.9081100001585583}
+{"ts": 1796660617.1837332, "pid": 35906, "event": "operation", "op": 47, "ok": true, "all_ok": true, "ms": 2.0838969999203982, "late_ms": 0.2279973332406371, "deadline_miss": false}
+{"ts": 1796660617.3504105, "pid": 35906, "event": "request", "path": "/work", "op": 48, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3895619999857445}
+{"ts": 1796660617.3504963, "pid": 35906, "event": "operation", "op": 48, "ok": true, "all_ok": true, "ms": 1.5018910000890173, "late_ms": 0.9088416666145349, "deadline_miss": false}
+{"ts": 1796660617.517191, "pid": 35906, "event": "request", "path": "/work", "op": 49, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.4799099999436294}
+{"ts": 1796660617.517275, "pid": 35906, "event": "operation", "op": 49, "ok": true, "all_ok": true, "ms": 1.5877519999776268, "late_ms": 0.9358459999475599, "deadline_miss": false}
+{"ts": 1796660617.6829946, "pid": 35906, "event": "request", "path": "/work", "op": 50, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.278345000173431}
+{"ts": 1796660617.6830769, "pid": 35906, "event": "operation", "op": 50, "ok": true, "all_ok": true, "ms": 1.3867469999695459, "late_ms": 0.27177233323527616, "deadline_miss": false}
+{"ts": 1796660617.8676627, "pid": 35906, "event": "request", "path": "/work", "op": 51, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 18.498406000162504}
+{"ts": 1796660617.8681734, "pid": 35906, "event": "operation", "op": 51, "ok": true, "all_ok": true, "ms": 19.034115999829737, "late_ms": 1.0509406668006704, "deadline_miss": false}
+{"ts": 1796660618.0176764, "pid": 35906, "event": "request", "path": "/work", "op": 52, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.6017580001062015}
+{"ts": 1796660618.0177944, "pid": 35906, "event": "operation", "op": 52, "ok": true, "all_ok": true, "ms": 1.7976740000449354, "late_ms": 1.244094999947265, "deadline_miss": false}
+{"ts": 1796660618.192274, "pid": 35906, "event": "request", "path": "/work", "op": 53, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 6.078187999946749}
+{"ts": 1796660618.1923945, "pid": 35906, "event": "operation", "op": 53, "ok": true, "all_ok": true, "ms": 6.224540999937744, "late_ms": 4.750650333335216, "deadline_miss": false}
+{"ts": 1796660618.3514616, "pid": 35906, "event": "request", "path": "/work", "op": 54, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.4986159999352822}
+{"ts": 1796660618.351545, "pid": 35906, "event": "operation", "op": 54, "ok": true, "all_ok": true, "ms": 1.6085509998902126, "late_ms": 1.8515266667691321, "deadline_miss": false}
+{"ts": 1796660618.517203, "pid": 35906, "event": "request", "path": "/work", "op": 55, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.126060999922629}
+{"ts": 1796660618.5173104, "pid": 35906, "event": "operation", "op": 55, "ok": true, "all_ok": true, "ms": 1.2577259999488888, "late_ms": 1.3007949999064294, "deadline_miss": false}
+{"ts": 1796660618.683619, "pid": 35906, "event": "request", "path": "/work", "op": 56, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.44409400013501}
+{"ts": 1796660618.6837049, "pid": 35906, "event": "operation", "op": 56, "ok": true, "all_ok": true, "ms": 1.5677240000968595, "late_ms": 0.7184713331298553, "deadline_miss": false}
+{"ts": 1796660618.8556125, "pid": 35906, "event": "request", "path": "/work", "op": 57, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 4.7623539999221975}
+{"ts": 1796660618.855753, "pid": 35906, "event": "operation", "op": 57, "ok": true, "all_ok": true, "ms": 4.9337339999055985, "late_ms": 2.7323016668105993, "deadline_miss": false}
+{"ts": 1796660619.0206017, "pid": 35906, "event": "request", "path": "/work", "op": 58, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 3.7346470001011767}
+{"ts": 1796660619.0206869, "pid": 35906, "event": "operation", "op": 58, "ok": true, "all_ok": true, "ms": 3.843841000161774, "late_ms": 2.0907989999159327, "deadline_miss": false}
+{"ts": 1796660619.18304, "pid": 35906, "event": "request", "path": "/work", "op": 59, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.3777599999684753}
+{"ts": 1796660619.1831317, "pid": 35906, "event": "operation", "op": 59, "ok": true, "all_ok": true, "ms": 1.4986749999934545, "late_ms": 0.21448333313855983, "deadline_miss": false}
+{"ts": 1796660619.3498297, "pid": 35906, "event": "request", "path": "/work", "op": 60, "seq": 0, "ok": true, "status": 200, "body_bytes": 12, "ms": 1.509596000005331}
+{"ts": 1796660619.3499134, "pid": 35906, "event": "operation", "op": 60, "ok": true, "all_ok": true, "ms": 1.6214250001667097, "late_ms": 0.20692266662081238, "deadline_miss": false}
+{"ts": 1796660619.5159125, "pid": 35906, "event": "end", "elapsed_s": 10.001156159999937, "planned": 60}

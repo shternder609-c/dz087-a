@@ -1,0 +1,125 @@
+{
+  "run": "v1_r1_n1_perf",
+  "version": "v1",
+  "rate": 1,
+  "mode": "perf",
+  "pid": 49600,
+  "planned": 10,
+  "completed": 10,
+  "full_success": 10,
+  "request_errors": 0,
+  "work": 10,
+  "checks": 0,
+  "server_work": 10,
+  "server_checks": 0,
+  "response_body_bytes": 120,
+  "seconds": 10.001575,
+  "throughput": 1.0,
+  "op_p50_ms": 2.218,
+  "op_p95_ms": 70.151,
+  "late_p95_ms": 11.042,
+  "deadline_miss": 0
+}
+{
+  "run": "v2_r1_n1_perf",
+  "version": "v2",
+  "rate": 1,
+  "mode": "perf",
+  "pid": 50256,
+  "planned": 10,
+  "completed": 10,
+  "full_success": 10,
+  "request_errors": 0,
+  "work": 10,
+  "checks": 20,
+  "server_work": 10,
+  "server_checks": 20,
+  "response_body_bytes": 180,
+  "seconds": 10.000258,
+  "throughput": 1.0,
+  "op_p50_ms": 3.221,
+  "op_p95_ms": 6.699,
+  "late_p95_ms": 21.003,
+  "deadline_miss": 0
+}
+{
+  "run": "v1_r2_n1_perf",
+  "version": "v1",
+  "rate": 2,
+  "mode": "perf",
+  "pid": 51094,
+  "planned": 20,
+  "completed": 20,
+  "full_success": 20,
+  "request_errors": 0,
+  "work": 20,
+  "checks": 0,
+  "server_work": 20,
+  "server_checks": 0,
+  "response_body_bytes": 240,
+  "seconds": 10.007448,
+  "throughput": 1.999,
+  "op_p50_ms": 2.256,
+  "op_p95_ms": 8.461,
+  "late_p95_ms": 12.186,
+  "deadline_miss": 0
+}
+{
+  "run": "v2_r2_n1_perf",
+  "version": "v2",
+  "rate": 2,
+  "mode": "perf",
+  "pid": 51878,
+  "planned": 20,
+  "completed": 20,
+  "full_success": 20,
+  "request_errors": 0,
+  "work": 20,
+  "checks": 40,
+  "server_work": 20,
+  "server_checks": 40,
+  "response_body_bytes": 360,
+  "seconds": 10.000207,
+  "throughput": 2.0,
+  "op_p50_ms": 3.287,
+  "op_p95_ms": 16.804,
+  "late_p95_ms": 9.084,
+  "deadline_miss": 0
+}
+{
+  "run": "v1_r6_n1_perf",
+  "version": "v1",
+  "rate": 6,
+  "mode": "perf",
+  "pid": 52737,
+  "planned": 60,
+  "completed": 60,
+  "full_success": 60,
+  "request_errors": 0,
+  "work": 60,
+  "checks": 0,
+  "server_work": 60,
+  "server_checks": 0,
+  "response_body_bytes": 720,
+  "seconds": 10.000125,
+  "throughput": 6.0,
+  "op_p50_ms": 1.757,
+  "op_p95_ms": 17.941,
+  "late_p95_ms": 11.277,
+  "deadline_miss": 0
+}
+Traceback (most recent call last):
+  File "/root/dz087a/analyze.py", line 85, in <module>
+    analyze(Path(sys.argv[1]))
+  File "/root/dz087a/analyze.py", line 19, in analyze
+    sv = read_json(d/'server.jsonl')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/dz087a/analyze.py", line 7, in read_json
+    return [json.loads(x) for x in p.read_text().splitlines()
+            ^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/json/decoder.py", line 340, in decode
+    raise JSONDecodeError("Extra data", s, end)
+json.decoder.JSONDecodeError: Extra data: line 1 column 156 (char 155)

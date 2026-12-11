@@ -1,0 +1,22 @@
+{
+  "run": "v2_r2_n2_perf",
+  "version": "v2",
+  "rate": 2,
+  "mode": "perf",
+  "pid": 59009,
+  "planned": 20,
+  "completed": 20,
+  "full_success": 20,
+  "request_errors": 0,
+  "work": 20,
+  "checks": 40,
+  "server_work": 20,
+  "server_checks": 40,
+  "response_body_bytes": 360,
+  "seconds": 10.000599,
+  "throughput": 2.0,
+  "op_p50_ms": 5.964,
+  "op_p95_ms": 24.427,
+  "late_p95_ms": 9.143,
+  "deadline_miss": 0
+}

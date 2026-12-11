@@ -1,0 +1,22 @@
+{
+  "run": "v1_r6_n1_perf",
+  "version": "v1",
+  "rate": 6,
+  "mode": "perf",
+  "pid": 52737,
+  "planned": 60,
+  "completed": 60,
+  "full_success": 60,
+  "request_errors": 0,
+  "work": 60,
+  "checks": 0,
+  "server_work": 60,
+  "server_checks": 0,
+  "response_body_bytes": 720,
+  "seconds": 10.000125,
+  "throughput": 6.0,
+  "op_p50_ms": 1.757,
+  "op_p95_ms": 17.941,
+  "late_p95_ms": 11.277,
+  "deadline_miss": 0
+}
